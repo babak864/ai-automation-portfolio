@@ -17,5 +17,5 @@ document.getElementById("contact-form").addEventListener("submit", (event) => {
     "Name: " + data.get("name") + "\nEmail: " + data.get("email") +
     "\n\nProject details:\n" + data.get("message")
   );
-  window.location.href = "mailto:YOUR_EMAIL@example.com?subject=" + subject + "&body=" + body;
+  window.location.href = "mailto:k.hasanzadeh.k@gmail.com?subject=" + subject + "&body=" + body;
 });
