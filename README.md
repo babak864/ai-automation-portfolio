@@ -22,3 +22,4 @@ Open `index.html` in a browser, or use a local static server.
 This is a static website. It can be hosted on a static hosting service whose terms permit your intended commercial use. Check provider eligibility and terms before publishing.
 
 No backend, analytics, tracking, or data storage is included.
+
